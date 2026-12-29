@@ -1,16 +1,16 @@
 ## Hi, I’m Kwezi Lee Mudacumura 👋
 
-I’m a final-year **Bachelor of Science in Computer Science** student at the **University of the Witwatersrand** with a strong interest in **data analysis**, **AI-assisted development**, and **cloud-based software systems**.
+I’m a **BSc Computer Science** graduate at the **University of the Witwatersrand** with a strong interest in **product management**, **AI-assisted development**, and **cloud-based software systems**.
 
 ### 🔹 Core Skills
-- Python, SQL, Java, C/C++, JavaScript, HTML, CSS  
+- Python, PostgreSQL, Typescript, C/C++, JavaScript, HTML,Tailwind CSS  
 - Data analysis using Excel and SQL  
-- Git, GitHub, VS Code  
+- Git, GitHub, VS Code , Docker 
 - Cloud platforms: Microsoft Azure, Firebase  
 - Agile & Scrum team-based development  
 
 ### 🔹 What I’m currently working on
-- Strengthening my data analysis and AI-related skills  
+- Strengthening my software enigineering skills and product management capabilities 
 - Building and improving academic and personal projects  
 - Preparing for entry-level and internship roles in data and AI-focused environments  
 
